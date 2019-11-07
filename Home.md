@@ -1,5 +1,4 @@
 # Welcome to the Open Ledgr wiki!
-***
 
 At its simplest, Open Ledgr is a place where you can add and track credits and debits from your financial accounts. Eventually I hope it will be able to track complex budgets and run reports, but that will (or won't) come as the project progresses.
 
