@@ -4,7 +4,7 @@ At its simplest, Open Ledgr is a place where you can add and track credits and d
 
 ### Why this exists
 
-My wife and I are continually trying to find means of tracking our budget. I downloaded many budget-type applications trying to find a simple yet comprehensive solution, but I always found something that I didn't like about them. I'm sure there are a myriad I did not try, and thousands more that industrious developers like Josh and myself have attempted to build, but where is the fun in that?!
+My wife and I are continually trying to find means of tracking our budget. I downloaded many budget-type applications trying to find a simple yet comprehensive solution, but I always found something that I didn't like about them. I know my search was _not_ comprehensive, and I'm sure there are thousands more that industrious developers like Josh and myself have attempted to build, but where is the fun in that?!
 
 This project is going to be created with the intention to:
 * be completely free and open source,
